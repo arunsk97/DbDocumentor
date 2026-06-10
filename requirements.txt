@@ -1,0 +1,2 @@
+pyodbc>=5.0
+anthropic>=0.40
